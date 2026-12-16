@@ -93,7 +93,7 @@ def cover(emoji, title_text, en, tags, week):
   <h1 style='font-size:2.6rem;font-weight:900;color:#fff;margin-bottom:10px;'>{title_text}</h1>
   <h2 style='font-size:1.25rem;font-weight:400;color:#93c5fd;margin-bottom:24px;'>{en}</h2>
   <div style='display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:22px;'>{tag_html}</div>
-  <p style='color:#bfdbfe;font-size:1.05rem;'>城市科技 · 高一第二學期 ｜ {week}</p>
+  <p style='color:#bfdbfe;font-size:1.05rem;'>城市科技 · 高一第二學期</p>
 </div>
 """
 
