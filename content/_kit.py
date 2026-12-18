@@ -224,6 +224,8 @@ def py(code, caption='', out=None):
 # 權限：只有擁有者能編輯；臺北市芳和實驗中學網域可檢視（資料夾設定，檔案自動繼承）。
 # 修改練習檔：python build_notebooks.py 後，在 Colab「檔案 → 上傳筆記本」或直接編輯雲端硬碟上的檔案。
 DRIVE_IDS = {
+    'L1.ipynb': '1icotiMeUmvKoTHMY0lV0lxcfhG52rFLB',   # 114-Python-L1-練習（第 1–2 章）
+    'L2.ipynb': '1EiMuRCEDZnMwfSYSbxy6quYea05UhhDU',   # 114-Python-L2-練習（第 3–4 章；解答版另存 1YXeN…）
     'py01_hello_colab.ipynb': '1IorXVliFq_vndE-vFzfXHdfpaCBaBkpM',
     'py02_variables.ipynb': '1ksCfXetMCPa0Z0vVNgFm_yX3MrzQNzO_',
     'py03_if.ipynb': '1ZS2K5Xjc62x_2L57cfnObxKU09HOcNIg',
